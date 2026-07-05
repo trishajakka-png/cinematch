@@ -1,8 +1,7 @@
-# 🎬 CineMatch — Full Stack Movie Recommendation System
+# CineMatch — Full Stack Movie Recommendation System
 
 A full stack AI-powered movie recommendation app built with **React + FastAPI + SVD/Content-Based ML**.
 
-## 🚀 Quick Start (Local Development)
 
 ### 1. Backend Setup
 
@@ -28,13 +27,13 @@ Frontend runs at: http://localhost:3000
 
 ---
 
-## 🔑 Default Admin Login
+##  Default Admin Login
 - Username: `admin`
 - Password: `admin123`
 
 ---
 
-## 📦 Project Structure
+##  Project Structure
 
 ```
 cinematch/
@@ -77,7 +76,7 @@ cinematch/
 
 ---
 
-## ✨ Features
+## Features
 - **JWT Authentication** — Register/Login with protected routes
 - **Movie Search** — Debounced search with genre filter + pagination
 - **Star Ratings** — Rate 1–5 stars, persisted to DB
@@ -87,7 +86,7 @@ cinematch/
 
 ---
 
-## 🧠 ML Architecture
+## ML Architecture
 
 ```
 User Ratings → SVD (Collaborative Filtering) → 70% weight
@@ -98,7 +97,7 @@ Movie Genres → TF-IDF + Cosine Similarity    → 30% weight
 
 ---
 
-## 🚀 Deploy to HuggingFace Spaces
+## Deploy to HuggingFace Spaces
 
 1. Create a new Space on huggingface.co (Docker SDK)
 2. Push this repo to the Space's git remote
@@ -106,13 +105,13 @@ Movie Genres → TF-IDF + Cosine Similarity    → 30% weight
 
 ---
 
-## 📝 Resume Description
+## Resume Description
 
 > "Built CineMatch, a full stack movie recommendation system using React, FastAPI, and a hybrid SVD + content-based ML model. Features JWT authentication, real-time search with pagination, star ratings, and an admin dashboard with model retraining. Deployed on HuggingFace Spaces via Docker."
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Tech |
 |---|---|
